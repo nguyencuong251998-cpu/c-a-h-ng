@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Điện Máy Kho Việt — Quản lý Bán hàng \u0026 Kho Gia dụng",
+  "description": "Ứng dụng Web/PWA quản lý kho và bán hàng đồ điện tử gia dụng, hỗ trợ tìm kiếm bằng hình ảnh, tính giá vốn bình quân, báo cáo doanh thu Excel/CSV và đồng bộ tệp dữ liệu offline-first.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
